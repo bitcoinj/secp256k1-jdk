@@ -111,7 +111,7 @@ jobs:
       - name: Build Aggregate Javadoc with Maven
         run: mvn javadoc:aggregate
       - name: Upload Javadoc as artifact
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: secp256k1-jdk-javadoc-maven
           path: target/reports/apidocs/
