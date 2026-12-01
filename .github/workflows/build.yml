@@ -132,7 +132,7 @@ jobs:
       - name: Git checkout
         uses: actions/checkout@v7
       - name: Install Nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
         with:
           github_access_token: ${{ secrets.GITHUB_TOKEN }}
       # Pre-build the devShell to allow multiple devShell steps and to have a clear point of failure
