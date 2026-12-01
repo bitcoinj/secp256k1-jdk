@@ -168,6 +168,6 @@ jobs:
 
   build_all_green_maven:
     runs-on: ubuntu-26.04
-    needs: [build_maven, build_graalvm_maven, javadoc_artifact_maven]
+    needs: [build_maven, build_graalvm_maven, javadoc_artifact_maven, build_nix]
     steps:
       - run: echo "All Maven upstream jobs passed"
